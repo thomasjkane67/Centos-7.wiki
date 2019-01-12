@@ -1,6 +1,6 @@
 ### Centos 7 Cheatsheet
 
-|:Command:|:Description:|
+|Command|Description|
 |-------|-----------|
 |ip a| Show ip addresses | 
 |nmcli d|Show enabled interfaces|
